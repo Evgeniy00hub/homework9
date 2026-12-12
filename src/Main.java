@@ -47,5 +47,45 @@ public class Main {
         System.out.println(Arrays.toString(outputArray2));
 
         System.out.println("Задача 3.");
+        int[] inputArray3 = {1000, 3000, 6000, 9000, 4500};
+        for (int i = 0; i < inputArray3.length; i++) {
+            if (inputArray3[i] >= 5000) {
+                boolean bonus = true;
+                System.out.println("Бонусы выше 5000: " + inputArray3[i]);
+            } else {
+                boolean bonus = false;
+            }
+        }
+        int[] outputArray3 = {6000, 9000};
+
+        System.out.println(Arrays.toString(inputArray3));
+        System.out.println(Arrays.toString(outputArray3));
+
+        System.out.println("Задача 4.");
+        int[] inputArray4 = {5700, 3200, -300, 700, 7600};
+        System.out.println(Arrays.toString(inputArray4));
+        boolean[] outputArray4 = new boolean[] {true};
+        for (int i = 0; i < inputArray4.length; i++) {
+            if (inputArray4[i] < 0) {
+                boolean credit = false;
+                outputArray4 = new boolean[]{credit};
+                System.out.println(Arrays.toString(outputArray4));
+                break;
+            } else {
+                System.out.println(Arrays.toString(outputArray4));
+            }
+        }
+
+        System.out.println("Задача 5.");
+        int[] inputArray5 = {20000, -10000, 0, 15000, -3000};
+        int[] outputArray5 = new int[0];
+        int i1 = 0;
+        for (int i = 0; i < inputArray5.length; i++) {
+            if (inputArray5[i] > 0) {
+                i1++;
+            }
+        }
+        System.out.println(Arrays.toString(inputArray4));
+        System.out.println("outputArray5: " + i1 + " месяца были рентабельными");
     }
 }
